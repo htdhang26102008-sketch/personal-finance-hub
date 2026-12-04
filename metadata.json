@@ -1,0 +1,6 @@
+{
+  "name": "Quản lý Chi tiêu Cá nhân",
+  "description": "Ứng dụng quản lý tài chính và chi tiêu cá nhân hiện đại bằng tiền Việt Nam Đồng (VND).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
